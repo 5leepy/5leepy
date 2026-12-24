@@ -1,17 +1,21 @@
 ![Header](./github-header-banner.png)
 
 <p align="center">
-  Tinkering with <b>Windows & WSL2</b>, running a 24/7 <b>Docker Home Lab</b>, and building web apps with <b>AI coding agents</b>.<br/>
-  I write down my setups, experiments, and daily troubleshooting notes at <a href="https://5leepy.github.io"><b>5leepy.github.io</b></a>.
+  <b>Nadir Nahdi (@5leepy)</b> — IT Systems, Web &amp; Automation Builder based in Surabaya, Indonesia.<br/>
+  Building operational web apps, AI-assisted workflows, and a 24/7 Docker Home Lab.
 </p>
 
 <p align="center">
-  <a href="https://5leepy.github.io">
-    <img src="https://img.shields.io/badge/📖_Tech_Logbook-5leepy.github.io-0d9488?style=for-the-badge" />
+  <a href="https://nadir.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-nadir.my.id-111827?style=for-the-badge" />
   </a>
   &nbsp;
-  <a href="https://5leepy.github.io/homelab/">
-    <img src="https://img.shields.io/badge/🖥️_Home_Lab-WSL2_+_Docker-2563eb?style=for-the-badge" />
+  <a href="https://tech.nadir.my.id">
+    <img src="https://img.shields.io/badge/Agency-tech.nadir.my.id-0f766e?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="https://5leepy.github.io">
+    <img src="https://img.shields.io/badge/Tech_Logbook-5leepy.github.io-2563eb?style=for-the-badge" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/nadirnahdi/">
@@ -21,7 +25,16 @@
 
 ---
 
-### 🛠️ Tech & Daily Stack
+### What I'm Building
+
+- 🌐 **[nadir.my.id](https://nadir.my.id)** — Bilingual (`ID ⇄ EN`) personal portfolio featuring interactive *Context Mode* and curated engineering case studies.
+- ⚙️ **[Nahdi Tech](https://tech.nadir.my.id)** — AI automation & operational systems studio helping businesses streamline WhatsApp, booking, and internal workflows.
+- 🖥️ **[Hybrid Home Lab](https://5leepy.github.io/homelab/)** — 24/7 home server (`Windows 11 + WSL2 Debian + Docker`) running Dockge, Pi-hole, Tailscale, Jellyfin, and self-hosted services.
+- 📖 **[Tech Logbook](https://5leepy.github.io)** — Public notes on Windows/WSL2, Docker Compose, and practical homelab architecture.
+
+---
+
+### Tech & Daily Stack
 
 <!-- Main Grid: 100% Symmetric (11 Top, 11 Bottom) -->
 <p align="center">
@@ -40,11 +53,3 @@
   &nbsp;
   <img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" />
 </p>
-
----
-
-### ⚡ What I'm Currently Up To
-
-- 🖥️ **[Hybrid Home Lab](https://5leepy.github.io/homelab/)** — Running a 24/7 home server on a repurposed ThinkPad (`Windows 11 + WSL2 Debian + Docker`) with Dockge, Pi-hole, Tailscale, Jellyfin, and an automated media stack.
-- 🤖 **AI-Assisted Building** — Designing and shipping web apps & internal tools through agentic workflows.
-- 📖 **[Tech Logbook](https://5leepy.github.io)** — Documenting real-world notes on Windows Terminal, WSL2, Docker Compose, and homelab architecture.
